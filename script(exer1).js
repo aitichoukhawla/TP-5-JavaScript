@@ -1,0 +1,10 @@
+let a = prompt("Entrez le premier nombre :");
+let b = prompt("Entrez le deuxième nombre :");
+let somme    = a+b;
+let diff     = a-b;
+let produit  = a*b;
+let quotient = a/b;
+console.log("Somme : " + somme);
+console.log("Différence : " + diff);
+console.log("Produit : " + produit);
+console.log("Quotient : " + quotient);
